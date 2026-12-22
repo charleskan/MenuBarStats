@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="382" viewBox="0 0 360 382">
+<rect width="360" height="382" rx="18" fill="#dce7f4"/>
+<rect x="28" y="16" width="304" height="32" rx="10" fill="#314965"/>
+<rect x="28" y="55" width="304" height="310" rx="14" fill="#fcfdff" stroke="#bdccdc"/>
+<text x="44" y="29" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="white" text-anchor="start" font-weight="600">C</text>
+<rect x="58" y="22" width="36" height="6" rx="2" fill="#192d45"/>
+<rect x="58" y="22" width="7" height="6" rx="2" fill="#26c966"/>
+<text x="44" y="41" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="white" text-anchor="start" font-weight="600">M</text>
+<rect x="58" y="34" width="36" height="6" rx="2" fill="#192d45"/>
+<rect x="58" y="34" width="31" height="6" rx="2" fill="#ffcb32"/>
+<path d="M44 143h272" stroke="#dbe2ec"/>
+<path d="M44 255h272" stroke="#dbe2ec"/>
+<path d="M44 311h272" stroke="#dbe2ec"/>
+<text x="45" y="80" font-family="Helvetica,Arial,sans-serif" font-size="14" fill="#172536" text-anchor="start" font-weight="400">↓  2.4 MB/s</text>
+<text x="310" y="80" font-family="Helvetica,Arial,sans-serif" font-size="14" fill="#172536" text-anchor="end" font-weight="400">↑  81 KB/s</text>
+<text x="45" y="105" font-family="Helvetica,Arial,sans-serif" font-size="14" fill="#172536" text-anchor="start" font-weight="400">Local IPv4</text>
+<text x="310" y="105" font-family="Helvetica,Arial,sans-serif" font-size="14" fill="#172536" text-anchor="end" font-weight="400">192.0.2.12</text>
+<text x="45" y="130" font-family="Helvetica,Arial,sans-serif" font-size="14" fill="#172536" text-anchor="start" font-weight="400">Outbound IPv4</text>
+<text x="310" y="130" font-family="Helvetica,Arial,sans-serif" font-size="14" fill="#172536" text-anchor="end" font-weight="400">203.0.113.8</text>
+<text x="45" y="216" font-family="Helvetica,Arial,sans-serif" font-size="14" fill="#172536" text-anchor="start" font-weight="400">RAM used</text>
+<text x="310" y="216" font-family="Helvetica,Arial,sans-serif" font-size="14" fill="#172536" text-anchor="end" font-weight="400">13.6 / 16 GB</text>
+<text x="45" y="242" font-family="Helvetica,Arial,sans-serif" font-size="14" fill="#172536" text-anchor="start" font-weight="400">Top 5 by CPU</text>
+<text x="310" y="242" font-family="Helvetica,Arial,sans-serif" font-size="14" fill="#172536" text-anchor="end" font-weight="400">›</text>
+<text x="45" y="340" font-family="Helvetica,Arial,sans-serif" font-size="14" fill="#172536" text-anchor="start" font-weight="400">Settings…</text>
+<text x="310" y="340" font-family="Helvetica,Arial,sans-serif" font-size="14" fill="#172536" text-anchor="end" font-weight="400"></text>
+<text x="45" y="168" font-family="Helvetica,Arial,sans-serif" font-size="14" fill="#172536" text-anchor="start" font-weight="400">CPU</text>
+<text x="155" y="168" font-family="Helvetica,Arial,sans-serif" font-size="14" fill="#172536" text-anchor="start" font-weight="400">Normal</text>
+<text x="310" y="168" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#172536" text-anchor="end" font-weight="600">19%</text>
+<circle cx="141" cy="163" r="4" fill="#19b565"/>
+<text x="45" y="193" font-family="Helvetica,Arial,sans-serif" font-size="14" fill="#172536" text-anchor="start" font-weight="400">Memory</text>
+<text x="155" y="193" font-family="Helvetica,Arial,sans-serif" font-size="14" fill="#172536" text-anchor="start" font-weight="400">Warning</text>
+<text x="310" y="193" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#172536" text-anchor="end" font-weight="600">85%</text>
+<path d="M141 182l6 11h-12z" fill="#edaa00"/>
+<text x="45" y="287" font-family="Helvetica,Arial,sans-serif" font-size="14" fill="#172536" text-anchor="start" font-weight="400">Disk</text>
+<text x="155" y="287" font-family="Helvetica,Arial,sans-serif" font-size="14" fill="#172536" text-anchor="start" font-weight="400">128 GB free</text>
+<text x="310" y="287" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#172536" text-anchor="end" font-weight="600">75%</text>
+<circle cx="141" cy="282" r="4" fill="#19b565"/>
+</svg>
